@@ -15,7 +15,7 @@ export default defineConfig(() => {
         manifest: {
           id: '/',
           name: 'TYT Türkçe, AYT Edebiyat Testi',
-          short_name: 'Güncel Müfredat TYT Türkçe ve YKS Edebiyat Testi',
+          short_name: 'TYT AYT Test',
           description:
             'Güncel Müfredat TYT Türkçe ve YKS Edebiyat Testi — Çevrimdışı da çalışabilen konu bazlı online test uygulaması. Hazırlayan: Mustafa Şahin · Kaynak: edebiyatdersi.com',
           theme_color: '#2c4a70',
@@ -47,7 +47,7 @@ export default defineConfig(() => {
         },
         workbox: {
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-          navigateFallbackDenylist: [/^\/api\//, /^\/ws/],
+          navigateFallbackDenylist: [/^\/api\//, /^\/ws/, /^\/gizlilik\.html$/, /^\/\.well-known\//],
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
           runtimeCaching: [
             {
