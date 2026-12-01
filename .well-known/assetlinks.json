@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.tyt_ayt_online_test.twa",
+      "sha256_cert_fingerprints": [
+        "96:3D:28:AB:0F:59:2D:06:B4:53:0C:35:30:80:CA:3A:80:D8:3B:C5:81:7F:29:C8:AD:1A:5F:3F:3B:5B:5A:12"
+      ]
+    }
+  }
+]
