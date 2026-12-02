@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.onrender.tyt_ayt_online_test.twa",
+        "sha256_cert_fingerprints": ["BB:32:82:CE:03:41:7D:63:61:FF:B7:59:13:D2:BA:12:0B:92:EA:B1:D3:85:1A:94:3D:F3:EF:4D:E4:4C:C6:8D"]
+      }
+    }]
